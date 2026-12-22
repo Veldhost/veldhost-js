@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", "module": "NodeNext", "moduleResolution": "NodeNext",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"], "types": ["node"],
+    "strict": true, "noUncheckedIndexedAccess": true, "skipLibCheck": true,
+    "declaration": true, "noEmit": true,
+    "paths": { "@veldhost/sdk": ["./src/index.ts"] }
+  },
+  "include": ["src", "examples", "test/types.ts"]
+}

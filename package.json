@@ -1,0 +1,30 @@
+{
+  "name": "@veldhost/sdk",
+  "version": "0.1.0",
+  "description": "Official TypeScript SDK for veldhost, managed web hosting in the EU: sites, deploys, DNS, domains, email and a SQL data warehouse.",
+  "keywords": ["veldhost", "hosting", "web-hosting", "eu-hosting", "gdpr", "deploy", "dns", "data-warehouse", "sql", "sdk", "api-client"],
+  "homepage": "https://veldhost.eu",
+  "bugs": "https://github.com/Veldhost/veldhost-js/issues",
+  "repository": { "type": "git", "url": "git+https://github.com/Veldhost/veldhost-js.git" },
+  "license": "MIT",
+  "author": "veldhost <info@veldhost.eu> (https://veldhost.eu)",
+  "type": "module",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "sideEffects": false,
+  "engines": { "node": ">=20" },
+  "publishConfig": { "access": "public" },
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run typecheck && npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "openapi-typescript": "^7.13.0",
+    "typescript": "^5.9.0"
+  }
+}
