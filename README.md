@@ -4,7 +4,9 @@
 
 This is the official client for the [veldhost API](https://veldhost.eu/docs/api-reference). Every endpoint is typed from the API's OpenAPI document, and the package has no runtime dependencies.
 
-> **Not on npm yet.** The first release is on its way. Until this notice is gone, do not install a package with this name from npm: it is not ours.
+```sh
+npm install @veldhost/sdk
+```
 
 Needs Node.js 20 or newer. Create a token under **Settings → Developer → API & MCP** ([how](https://veldhost.eu/docs/api-authentication)) and keep it on the server: never ship it in front-end code.
 
